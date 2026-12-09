@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+mysql.json
+账户.xlsx
+
+# Browser / driver
+.browser_profile/
+chromedriver.exe
+chromedriver.exe.bak*
+_chromedriver_dl/
+
+# Runtime
+logs/
+*.bak
+.status_pending.json
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Saved web pages (debug dumps)
+*.html
+*_files/
